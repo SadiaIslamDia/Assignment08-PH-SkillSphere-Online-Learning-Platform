@@ -1,18 +1,36 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { useState } from "react";
+import toast from "react-hot-toast";
+import { authClient } from "@/lib/auth-client";
+import UserAvatar from "@/components/UserAvatar";
 
 export default function Navbar() {
   const pathname = usePathname();
+  const router = useRouter();
   const [menuOpen, setMenuOpen] = useState(false);
+
+  const { data: session, isPending } = authClient.useSession();
 
   const navLinks = [
     { href: "/", label: "Home" },
     { href: "/courses", label: "Courses" },
     { href: "/my-profile", label: "My Profile" },
   ];
+
+  async function handleLogout() {
+    try {
+      await authClient.signOut();
+      toast.success("Logged out successfully!");
+      setMenuOpen(false);
+      router.push("/");
+      router.refresh();
+    } catch {
+      toast.error("Failed to logout. Please try again.");
+    }
+  }
 
   return (
     <header className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-orange-100 shadow-xs">
@@ -48,20 +66,43 @@ export default function Navbar() {
             })}
           </nav>
 
-          {/* Desktop Auth Buttons */}
+          {/* Desktop Auth Section */}
           <div className="hidden md:flex items-center gap-3">
-            <Link
-              href="/login"
-              className="btn btn-sm btn-ghost text-gray-700 hover:text-orange-600"
-            >
-              Login
-            </Link>
-            <Link
-              href="/register"
-              className="btn btn-sm bg-orange-600 hover:bg-orange-700 text-white border-none"
-            >
-              Register
-            </Link>
+            {isPending ? (
+              <span className="loading loading-spinner loading-sm text-orange-600" />
+            ) : session?.user ? (
+              <div className="flex items-center gap-3">
+                <Link href="/my-profile" title={session.user.name || "My Profile"}>
+                  <UserAvatar
+                    src={session.user.image}
+                    alt={session.user.name || "User"}
+                    className="w-9 h-9 rounded-full object-cover border-2 border-orange-200"
+                  />
+                </Link>
+                <button
+                  type="button"
+                  onClick={handleLogout}
+                  className="btn btn-sm bg-orange-600 hover:bg-orange-700 text-white border-none"
+                >
+                  Logout
+                </button>
+              </div>
+            ) : (
+              <>
+                <Link
+                  href="/login"
+                  className="btn btn-sm btn-ghost text-gray-700 hover:text-orange-600"
+                >
+                  Login
+                </Link>
+                <Link
+                  href="/register"
+                  className="btn btn-sm bg-orange-600 hover:bg-orange-700 text-white border-none"
+                >
+                  Register
+                </Link>
+              </>
+            )}
           </div>
 
           {/* Mobile Menu Button */}
@@ -117,21 +158,48 @@ export default function Navbar() {
                 </Link>
               );
             })}
+
             <div className="pt-2 flex flex-col gap-2 px-3">
-              <Link
-                href="/login"
-                onClick={() => setMenuOpen(false)}
-                className="btn btn-sm btn-outline border-orange-600 text-orange-600 hover:bg-orange-600 hover:text-white"
-              >
-                Login
-              </Link>
-              <Link
-                href="/register"
-                onClick={() => setMenuOpen(false)}
-                className="btn btn-sm bg-orange-600 hover:bg-orange-700 text-white border-none"
-              >
-                Register
-              </Link>
+              {isPending ? (
+                <span className="loading loading-spinner loading-sm text-orange-600" />
+              ) : session?.user ? (
+                <div className="flex items-center justify-between pt-2 border-t border-orange-50">
+                  <div className="flex items-center gap-2">
+                    <UserAvatar
+                      src={session.user.image}
+                      alt={session.user.name || "User"}
+                      className="w-8 h-8 rounded-full object-cover border border-orange-200"
+                    />
+                    <span className="text-sm font-medium text-gray-800">
+                      {session.user.name}
+                    </span>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={handleLogout}
+                    className="btn btn-sm bg-orange-600 hover:bg-orange-700 text-white border-none"
+                  >
+                    Logout
+                  </button>
+                </div>
+              ) : (
+                <>
+                  <Link
+                    href="/login"
+                    onClick={() => setMenuOpen(false)}
+                    className="btn btn-sm btn-outline border-orange-600 text-orange-600 hover:bg-orange-600 hover:text-white"
+                  >
+                    Login
+                  </Link>
+                  <Link
+                    href="/register"
+                    onClick={() => setMenuOpen(false)}
+                    className="btn btn-sm bg-orange-600 hover:bg-orange-700 text-white border-none"
+                  >
+                    Register
+                  </Link>
+                </>
+              )}
             </div>
           </div>
         )}
