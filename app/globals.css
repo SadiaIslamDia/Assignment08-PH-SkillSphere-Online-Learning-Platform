@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default;
+}
+
+/* Warm orange theme custom variables for SkillSphere */
+:root {
+  --brand-orange: #ea580c;
+  --brand-orange-light: #fff7ed;
+}
+
+body {
+  background-color: #fffaf5;
+  color: #1f2937;
+}
