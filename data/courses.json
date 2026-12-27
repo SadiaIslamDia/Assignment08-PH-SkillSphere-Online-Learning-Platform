@@ -1,0 +1,144 @@
+[
+  {
+    "id": 1,
+    "title": "Complete Web Development Bootcamp",
+    "instructor": "John Doe",
+    "duration": "24 hours",
+    "rating": 4.9,
+    "level": "Beginner",
+    "description": "Learn HTML, CSS, JavaScript, React, and Next.js from scratch and build real-world full-stack web applications.",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80",
+    "category": "Web Development",
+    "curriculum": [
+      "Module 1: HTML5 & Semantic Structure",
+      "Module 2: Modern CSS & Flexbox/Grid",
+      "Module 3: JavaScript Fundamentals & DOM",
+      "Module 4: React Components & Hooks",
+      "Module 5: Next.js App Router & Deployment"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "UI/UX Design Essentials with Figma",
+    "instructor": "Sarah Jenkins",
+    "duration": "16 hours",
+    "rating": 4.8,
+    "level": "Beginner",
+    "description": "Master wireframing, prototyping, color systems, and responsive user interface design using Figma.",
+    "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=80",
+    "category": "Design",
+    "curriculum": [
+      "Module 1: Design Thinking & User Research",
+      "Module 2: Wireframing & Information Architecture",
+      "Module 3: Typography, Color & Spacing Systems",
+      "Module 4: Interactive Prototyping in Figma",
+      "Module 5: Handoff & Design Portfolio"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Digital Marketing & SEO Mastery",
+    "instructor": "Ayesha Rahman",
+    "duration": "14 hours",
+    "rating": 4.7,
+    "level": "Intermediate",
+    "description": "Grow businesses online with search engine optimization, content marketing, social media ads, and analytics.",
+    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
+    "category": "Marketing",
+    "curriculum": [
+      "Module 1: Digital Marketing Foundations",
+      "Module 2: Keyword Research & On-Page SEO",
+      "Module 3: Social Media Strategy & Paid Ads",
+      "Module 4: Email Marketing Funnels",
+      "Module 5: Google Analytics & Conversion Tracking"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Python Programming for Data Science",
+    "instructor": "David Chen",
+    "duration": "22 hours",
+    "rating": 4.9,
+    "level": "Beginner",
+    "description": "Build a strong foundation in Python, NumPy, Pandas, and data visualization for modern data analysis.",
+    "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
+    "category": "Data Science",
+    "curriculum": [
+      "Module 1: Python Syntax, Loops & Functions",
+      "Module 2: Working with Lists, Dicts & Files",
+      "Module 3: Data Cleaning with Pandas",
+      "Module 4: Numerical Computing with NumPy",
+      "Module 5: Charts & Storytelling with Matplotlib"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "React & Next.js Frontend Architecture",
+    "instructor": "John Doe",
+    "duration": "18 hours",
+    "rating": 4.6,
+    "level": "Intermediate",
+    "description": "Go beyond the basics with Server Components, routing patterns, API integration, and performance optimization.",
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+    "category": "Web Development",
+    "curriculum": [
+      "Module 1: Component Composition & State Patterns",
+      "Module 2: Server vs Client Components",
+      "Module 3: Dynamic Routing & Data Fetching",
+      "Module 4: Authentication & Protected Routes",
+      "Module 5: Production Optimization"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Graphic Design & Brand Identity",
+    "instructor": "Sarah Jenkins",
+    "duration": "12 hours",
+    "rating": 4.5,
+    "level": "Beginner",
+    "description": "Learn logo creation, brand guidelines, layout principles, and visual storytelling for modern brands.",
+    "image": "https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=80",
+    "category": "Design",
+    "curriculum": [
+      "Module 1: Elements & Principles of Design",
+      "Module 2: Logo Design Process",
+      "Module 3: Creating a Brand Style Guide",
+      "Module 4: Social Media & Print Templates"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Social Media Content & Video Strategy",
+    "instructor": "Ayesha Rahman",
+    "duration": "10 hours",
+    "rating": 4.6,
+    "level": "Beginner",
+    "description": "Plan engaging short-form videos, build a consistent content calendar, and grow an organic audience.",
+    "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=800&q=80",
+    "category": "Marketing",
+    "curriculum": [
+      "Module 1: Understanding Platform Algorithms",
+      "Module 2: Scripting & Hook Writing",
+      "Module 3: Mobile Shooting & Basic Editing",
+      "Module 4: Content Calendar & Growth Metrics"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Database Design & MongoDB Basics",
+    "instructor": "David Chen",
+    "duration": "15 hours",
+    "rating": 4.8,
+    "level": "Intermediate",
+    "description": "Understand NoSQL document modeling, CRUD operations, indexing, and connecting MongoDB Atlas to Node.js apps.",
+    "image": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?auto=format&fit=crop&w=800&q=80",
+    "category": "Web Development",
+    "curriculum": [
+      "Module 1: SQL vs NoSQL Concepts",
+      "Module 2: Setting Up MongoDB Atlas",
+      "Module 3: CRUD Queries & Filtering",
+      "Module 4: Schema Design Best Practices",
+      "Module 5: Connecting MongoDB with Next.js"
+    ]
+  }
+]
