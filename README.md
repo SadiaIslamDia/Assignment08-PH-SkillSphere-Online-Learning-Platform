@@ -4,7 +4,7 @@ SkillSphere is a beginner-friendly online learning platform built with Next.js A
 
 ## Live URL
 
-- Live Site: `https://your-vercel-app-url.vercel.app` (Update after deploying to Vercel)
+- Live Site: https://skillsphere-online-learning-platfor-bay.vercel.app/
 
 ## Key Features
 
